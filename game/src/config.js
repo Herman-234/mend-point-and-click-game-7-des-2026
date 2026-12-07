@@ -30,16 +30,16 @@ export const NPCS = [
 
 // Dialogue: each NPC remembers what you did (memory flags change their lines).
 export const LINES = {
-  sari:    ['Tehku dingin sejak subuh. Kalau ada Teh Melati hangat, aku bisa bernapas lagi.', 'Benang emas ini? Untuk Nyi Kenanga. Dia menjahit kenangan yang robek.', 'Surat ini... dari almarhum suamiku. Terima kasih. Payung ini untukmu — hujan di pasar malam itu rindu.'],
-  darno:   ['Jam-jamku berhenti di angka yang sama. Kancing giok itu kunci putarannya.', 'Jam saku ini untuk anak layang-layang itu. Dia selalu menanyakan waktu.', 'Kunci kuningan! Peti di bawah mejaku akhirnya terbuka. Foto ini... istriku, 40 tahun lalu.'],
-  kenanga: ['Gaun pengantin ini robek di tengah. Benang emas, tolong... aku sudah menunggu seratus tahun.', 'Kancing ini pas. Sekarang aku ingat wajahku sendiri.', 'Foto ini — aku yang memotretnya. Surat balasan untuk Mbak Sari, tolong sampaikan.'],
-  layang:  ['Layang-layangku jatuh ke sumur. Tanpa jam, aku tak tahu kapan angin datang.', 'Jam saku! Sekarang aku tahu: angin datang pukul tiga pagi.', 'Payung kertas ini bisa terbang! Bintang kertas untukmu — pasang di pohon lentera.'],
-  kucing:  ['Meong. (Kucing itu menatap layang-layangmu, lalu sumur.)', 'Meong! (Ia menjatuhkan kunci kuningan ke kakimu, lalu menghilang ke dalam kabut.)'],
+  sari:    ['Tehku dingin sejak subuh. Kalau ada Teh Melati hangat, aku bisa bernapas lagi.', 'Benang emas ini? Untuk Nyi Kenanga. Dia menjahit kenangan yang robek.', 'Surat ini... dari almarhum suamiku. Terima kasih. Payung ini untukmu — hujan di pasar malam itu rindu.', 'Teh hangatmu menyelamatkan pagiku. Nenekmu dulu menyeduh yang sama.', 'Kalau fajar tiba, sampaikan salamku pada nenekmu.'],
+  darno:   ['Jam-jamku berhenti di angka yang sama. Kancing giok itu kunci putarannya.', 'Jam saku ini untuk anak layang-layang itu. Dia selalu menanyakan waktu.', 'Kunci kuningan! Peti di bawah mejaku akhirnya terbuka. Foto ini... istriku, 40 tahun lalu.', 'Jam saku itu berdetak lagi berkat kancingmu. Empat puluh tahun.', 'Istriku suka teh melati. Kau mengingatkanku pada masa muda kami.'],
+  kenanga: ['Gaun pengantin ini robek di tengah. Benang emas, tolong... aku sudah menunggu seratus tahun.', 'Kancing ini pas. Sekarang aku ingat wajahku sendiri.', 'Foto ini — aku yang memotretnya. Surat balasan untuk Mbak Sari, tolong sampaikan.', 'Seratus tahun menjahit, akhirnya gaunku utuh. Kau pandai, Nak.', 'Foto itu kubawa sejak 1926. Kini kenanganku tidak lagi robek.'],
+  layang:  ['Layang-layangku jatuh ke sumur. Tanpa jam, aku tak tahu kapan angin datang.', 'Jam saku! Sekarang aku tahu: angin datang pukul tiga pagi.', 'Payung kertas ini bisa terbang! Bintang kertas untukmu — pasang di pohon lentera.', 'Angin pukul tiga datang! Layang-layangku terbang setinggi bintang.', 'Bintang kertasmu sudah kupasang di pohon lentera.'],
+  kucing:  ['Meong. (Kucing itu menatap layang-layangmu, lalu sumur.)', 'Meong! (Ia menjatuhkan kunci kuningan ke kakimu, lalu menghilang ke dalam kabut.)', 'Meong. (Kucing itu menggosokkan kepalanya ke kakimu, lalu menatap sumur.)', 'Meong! (Ia menjatuhkan koin perak di kakimu — upah penjaga sumur.)'],
 };
 export const HINTS = {
-  board: 'Papan pengumuman: "Barang hilang malam ini: kantong koin, sapu lidi, manik-manik. Ambil di sumur."',
-  well: 'Sumur tua. Di dasarnya berkilau Kantong Koin — seseorang menjatuhkannya tadi.',
-  tree: 'Pohon lentera nenek. Cahayanya tidak pernah padam, bahkan setelah beliau tiada.',
+  board: 'Papan pengumuman: "Barang hilang malam ini: kantong koin, sapu lidi, manik-manik. Ambil di sumur." — Di bawahnya, coretan kapur: "Yang menemukan, tolong kembalikan. Pasar ini hidup dari kejujuran."',
+  well: 'Sumur tua. Di dasarnya berkilau Kantong Koin — seseorang menjatuhkannya tadi. Airnya hitam dan dingin, tapi memantulkan bulan seperti cermin.',
+  tree: 'Pohon lentera nenek. Cahayanya tidak pernah padam, bahkan setelah beliau tiada. Tujuh lentera, tujuh kenangan — satu untuk setiap jiwa yang hilang.',
 };
 // The 9 puzzle steps, in story order: give X to NPC, receive Y.
 export const STEPS = [

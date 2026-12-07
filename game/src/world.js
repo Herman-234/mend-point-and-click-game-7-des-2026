@@ -35,7 +35,8 @@ export function talkTo(s, id) {
     return;
   }
   const mem = s.helped[id] ? ' (Ia tersenyum — kau sudah menolongnya tadi.)' : '';
-  s.dlg = { who: n.name, lines: [LINES[id][Math.min(stage, LINES[id].length - 1)] + mem], i: 0 };
+  const pool = LINES[id], idx = stage < 2 ? stage : 2 + (s.steps % 3);
+  s.dlg = { who: n.name, lines: [pool[Math.min(idx, pool.length - 1)] + mem], i: 0 };
 }
 export function useHotspot(s, act) {
   if (act === 'well' && !hasItem(s, 'purse')) { addItem(s, 'purse'); s.dlg = { who: 'Sumur Tua', lines: [HINTS.well], i: 0 }; return; }

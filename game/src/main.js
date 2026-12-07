@@ -10,6 +10,10 @@ if (shot === 'play') {
   s.screen = 'play'; s.flags = { sari: 1, kenanga: 1, darno: 1 }; s.helped = { sari: 1, kenanga: 1, darno: 1 };
   s.inv = ['lantern', 'tea', 'purse', 'watch', 'kite']; s.steps = 4; s.mira.x = 420; s.mira.tx = 420;
   s.dlg = { who: 'Nyi Kenanga', lines: ['Kancing ini pas. Sekarang aku ingat wajahku sendiri. (Ia tersenyum — kau sudah menolongnya tadi.)', 'Foto lama itu masih di peti Pak Darno. Kunci kuningannya ada pada Si Kucing.'], i: 0 };
+} else if (shot === 'cover') {
+  s.screen = 'play'; s.steps = 1; s.flags = {}; s.helped = {};
+  s.inv = ['lantern', 'tea']; s.mira.x = 320; s.mira.tx = 320;
+  s.dlg = { who: 'Mbak Sari', lines: ['Tehku dingin sejak subuh. Kalau ada Teh Melati hangat, aku bisa bernapas lagi.', 'Benang emas ini? Untuk Nyi Kenanga. Dia menjahit kenangan yang robek.'], i: 0 };
 } else if (shot === 'end') {
   s.screen = 'play'; s.won = true; s.steps = 9; s.flags = { sari: 2, kenanga: 2, darno: 2, layang: 2, kucing: 1 };
   s.helped = { sari: 1, kenanga: 1, darno: 1, layang: 1, kucing: 1 }; s.inv = ['lantern', 'star', 'umbrella'];
@@ -56,12 +60,12 @@ function drawUI(t) {
     if (s.sel === i) { c.strokeStyle = '#ffd700'; c.lineWidth = 3; box(x, 668, 60, 44, 8); c.stroke(); }
     c.fillStyle = '#1c1230'; c.font = 'bold 15px sans-serif'; c.textAlign = 'center'; c.fillText(it.s, x + 30, 696); c.textAlign = 'left'; });
   if (s.dlg) {
-    c.fillStyle = 'rgba(16,8,28,.93)'; c.fillRect(40, 500, 1200, 128);
-    c.strokeStyle = '#ffb347'; c.lineWidth = 2; c.strokeRect(40, 500, 1200, 128);
-    c.fillStyle = '#ffb347'; c.font = 'bold 17px sans-serif'; c.fillText(s.dlg.who, 64, 530);
+    c.fillStyle = 'rgba(16,8,28,.93)'; c.fillRect(40, 56, 1200, 122);
+    c.strokeStyle = '#ffb347'; c.lineWidth = 2; c.strokeRect(40, 56, 1200, 122);
+    c.fillStyle = '#ffb347'; c.font = 'bold 17px sans-serif'; c.fillText(s.dlg.who, 64, 86);
     c.fillStyle = '#fff'; c.font = '16px sans-serif';
-    wrap(s.dlg.lines[s.dlg.i], 95).forEach((ln, i) => c.fillText(ln, 64, 560 + i * 22));
-    c.fillStyle = '#c9b8e0'; c.font = '13px sans-serif'; c.fillText('klik untuk lanjut ▸', 1100, 612);
+    wrap(s.dlg.lines[s.dlg.i], 95).forEach((ln, i) => c.fillText(ln, 64, 116 + i * 22));
+    c.fillStyle = '#c9b8e0'; c.font = '13px sans-serif'; c.fillText('klik untuk lanjut ▸', 1100, 164);
   }
   if (s.screen === 'title') {
     c.fillStyle = 'rgba(8,4,18,.72)'; c.fillRect(0, 0, W, H); c.textAlign = 'center';
